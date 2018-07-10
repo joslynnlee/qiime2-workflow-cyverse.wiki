@@ -11,7 +11,7 @@ Jump to Sections:
 1. [Getting Acquainted with CyVerse](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Cloud-Computing/_edit#getting-acquainted-with-cyverse)
 2. [Launch an Instance in Atmosphere](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Cloud-Computing/_edit#launch-an-instance-in-atmosphere)
 3. [Initialize iCommands](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Cloud-Computing/_edit#initialize-icommands)
-
+4. [Suspending an Instance](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Cloud-Computing/_edit#suspending-an-instance)
 -------
 
 ### Getting acquainted with CyVerse
@@ -239,5 +239,19 @@ iplant
 ils
 ```
 You will see a list of available directories in your CyVerse account. If you want to transfer files or directories from the [Data Store](https://pods.iplantcollaborative.org/wiki/display/DS/Data+Store+Intro), that can be found [here](https://pods.iplantcollaborative.org/wiki/display/DS/Using+iCommands).
+
+[Return to top](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Cloud-Computing/_edit#introduction)
+
+### Suspending an Instance
+
+Our instance is very large and will use up our Allocation Units (AU) very quickly. We can always request more AUs if needed. If you are not moving on to the next module, you should `Suspend` your image.
+
+> A suspended instance allows you to save your instance state, without using allocated time, and then restore it to active status later. Although allocation time is not used for the suspended instance, CPU and memory resources remain allocated for the instance and thus cannot be used for other instances.
+
+1. Navigate to your `Instance` page. On the right hand side of the page, click on the the `Suspend` button. This will pause our instance, it will not delete it. 
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/15-open-old-web-shell.png)
+
+2. The iRODS set-up will remain on the Instance. Log-in to Atmosphere the next time you return and follow the [Module: Introduction to the Jupyter Notebook](https://github.com/joslynnlee/qiime2/wiki/Module:-Introduction-to-Jupyter-Notebook) to see how to connect.
 
 [Return to top](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Cloud-Computing/_edit#introduction)
