@@ -9,12 +9,14 @@ In this lesson, we will learn how to use Jupyter Notebooks on our CyVerse Atmosp
 -------
 Jump to Sections:
 
-1. [Transfer files from shared directory](https://github.com/joslynnlee/qiime2/wiki/_new#transfer-files-from-shared-directory)
-2. [section2](link)
+1. Restarting an Instance
+2. [Transfer files from shared directory](https://github.com/joslynnlee/qiime2/wiki/_new#transfer-files-from-shared-directory)
 3. [section3](link)
 
 -------
-### Starting up Instance
+### Restarting up Instance
+
+To conserve allocation units (AUs), an instance can be suspended. The instance will need to be r
 
 ### Transfer files from shared directory
 
