@@ -122,31 +122,31 @@ An instance, in the Atmosphere world, is a VM image that has been launched. Each
 
 We will need to set up our own virtual machine | instance, here are the basic parameters we need to consider:
 
-**Basic Info**
-
-Instance Name:
-
-Base Image Version:
-
-Project:
-
-**Resources**
-
-Allocation Source:
-
-Provider:
-
-Instance Size:
-
-Allocation Use:
-
-Resources Instance Will Use:
-
-A total of X of X allocation GBs of Units:
+> **Basic Info**
+> 
+> `Instance Name`: Enter the name for the instance.
+> 
+> `Base Image Version`: Select the base image version of the image to use.
+> 
+> `Project`: Select a project to put all items.
+> 
+> **Resources**
+> 
+> `Allocation Source`: username
+> 
+> `Provider`: The CyVerse Cloud – Marana cloud provider is available for all users. This is the general-purpose default provider.
+> 
+> `Instance Size`: Instance size is set by default to the smallest amount available in each provider.
+> 
+> `Allocation Use`: The instance size you select determines how much of your resource allocation you use.
+> 
+> `Resources Instance Will Use`: The instance size you select determines how much of your resource instance allocation you use.
+> 
+> `A total of X of X allocation GBs of Units`: The size you select determines how much of your resource allocation you have available and it will use.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/08-fill-in-instance.png)
 
-10. In order to run the programs algorithms we require the largest instance size - xlarge3 (CPU:16, Mem: 128 GB, Disk:1200 GB). Once everything is filled in like below, click on `LAUNCH INSTANCE`.
+In order to run the programs algorithms we require the largest instance size - xlarge3 (CPU:16, Mem: 128 GB, Disk:1200 GB). Once everything is filled in like below, click on `LAUNCH INSTANCE`.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/09-launch-instance.png)
 
@@ -154,5 +154,44 @@ Once we've got the necessary VM setup, we can watch the status go from `building
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/10-building.png)
 
+> Note: All new and existing users will have a 168 AUs starter allocation, enough time to continuously run a 1 CPU-core instance for 1 week. Users who exceed their allocation will have their instances suspended until their allocation is refreshed. Additional allocation can be obtained using the 'Request more resources' form within Atmosphere, which will be reviewed by an allocation committee. Your resource usage is determined by the cumulative amount of CPUs, RAM, and Atmosphere Units (AUs), or a combination of the three. One AU is roughly equivalent to one CPU-hour, or one CPU-core used per hour. For example, a 16-core instance running for one hour uses 16 AUs. 
+
+Success `active`:
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/14-status-active.png)
+
 ### Lesson 3 - Initialize iCommands
 
+Now that our `instance` is `active` we can remote login to access the compute resources. iCommands is a collection of commands for Linux and Mac OS operating systems that are used in the iRODS system to interact with the CyVerse Data Store. Many commands are very similar to Unix utilities. For example, to list files and directories, in Linux you use `ls`, but in iCommands you use `ils`. iCommands must be installed and configured for your `instance` system. We will now begin to work in a shell environment. To get this started, we will go through the motions and this will make more sense as we continue to work on our instance!
+
+In the Atmosphere page for our instance `qiime`, we can login through the Open Web Shell.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/15-open-old-web-shell.png)
+
+The following open screen will pop-up.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/16-opening-screen.png)
+
+After the command prompt `$` Type in the command below and press `enter`.
+
+    $ iinit
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/17-initialize-icommands.png)
+
+This will initialize After the command prompt `$` Type in the command below and press `enter`.
+
+    $ iinit
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/18-set-up-icommands1.png)
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/19-set-up-icommands2.png)
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/20-set-up-icommands3.png)
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/21-set-up-icommands4.png)
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/22-set-up-icommands5.png)
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/23-set-up-icommands6.png)
+
+``
