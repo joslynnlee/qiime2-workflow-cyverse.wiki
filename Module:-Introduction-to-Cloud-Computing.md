@@ -248,17 +248,31 @@ Our instance is very large and will use up our Allocation Units (AU) very quickl
 
 > A suspended instance allows you to save your instance state, without using allocated time, and then restore it to active status later. Although allocation time is not used for the suspended instance, CPU and memory resources remain allocated for the instance and thus cannot be used for other instances.
 
-1.  Click Projects on the menu bar and then click to open the project with the instance to suspend.
+1. Click Projects on the menu bar and then click to open the project with the instance to suspend.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/60-projects.png)
 
 2. Click the checkbox for the active instance to suspend.
 
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/61-checkbox-instance.png)
+
 3. Click Suspend at the top right.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/53-check-box-suspend.png)
 
 4. Click yes to the prompt.
 
-5. The status changes to Active - suspending and finally to Suspended, and the IP address changes to 0.0.0.0 to indicate it is now unassigned. This process may take up to 30 minutes to complete so please be patient.
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/54-click-yes-suspend.png)
+
+5. The status changes to Active - suspending.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/55-instance-suspending.png)
+
+6.  The status will change to Suspended, and the IP address changes to 0.0.0.0 or N/A to indicate it is now unassigned. This process may take up to 30 minutes to complete so please be patient.
 You may resume (up to the limit specified in Allocation Policies) or delete the instance at any time.
 
-6. The iRODS set-up will remain on the Instance. Log-in to Atmosphere the next time you return and follow the [Module: Introduction to the Jupyter Notebook](https://github.com/joslynnlee/qiime2/wiki/Module:-Introduction-to-Jupyter-Notebook) to see how to connect.
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/51-suspended.png)
+
+7. The iRODS set-up will remain on the Instance. Log-in to Atmosphere the next time you return and follow the [Module: Introduction to the Jupyter Notebook](https://github.com/joslynnlee/qiime2/wiki/Module:-Introduction-to-Jupyter-Notebook) to see how to connect.
 
 [Return to top](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Cloud-Computing/_edit#introduction)
