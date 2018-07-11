@@ -41,6 +41,8 @@ Resuming a suspended instance
 
 6. The instance status changed to `Active` means it is ready!
 
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/65-active-instance.png)
+
 More information [on resuming an instance.](https://wiki.cyverse.org/wiki/display/atmman/Suspending%2C+Stopping%2C+Rebooting%2C+Resuming%2C+Starting%2C+Moving%2C+and+Deleting+Instances)
 
 ### Transfer files from shared directory
