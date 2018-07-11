@@ -10,8 +10,8 @@ In this lesson, we will learn how to use Jupyter Notebooks on our CyVerse Atmosp
 Jump to Sections:
 
 1. [Restarting an Instance](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#restarting-up-instance)
-2. [Transfer files from shared directory](https://github.com/joslynnlee/qiime2/wiki/_new#transfer-files-from-shared-directory)
-3. [section3](link)
+2. [Transfer files from shared directory](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#transfer-files-from-shared-directory)
+3. [section3](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#transfer-files-from-shared-directory)
 
 -------
 ### Restarting up Instance
@@ -49,6 +49,31 @@ More information [on resuming an instance.](https://wiki.cyverse.org/wiki/displa
 
 These `Montana Water Samples` are [shared on the CyVerse Data Store](https://wiki.cyverse.org/wiki/display/DEmanual/Sharing+Data+Files+and+Folders) by your instructor. The instructor should have collected your username prior to starting this module.
 
-1. In the previous [Module: Introduction to Cloud Computing](https://github.com/joslynnlee/qiime2/wiki/Module:-Introduction-to-Cloud-Computing), the instance was set-up to run.
+1. In the previous [Module: Introduction to Cloud Computing](https://github.com/joslynnlee/qiime2/wiki/Module:-Introduction-to-Cloud-Computing), the instance was set-up to run. This assumes you are logged in and have launched your `Open Old Web Shell`.
 
-2. 
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/15-open-old-web-shell.png)
+
+2. To check if you've connected to the CyVerse Data Store, use the iCommands `ils` list command after the command `prompt`. It will show all the available directories found in the CyVerse DataStore.
+
+```
+$ ils
+``` 
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/25-type-ils-test.png)
+
+3. To transfer the shared directory `microbiome-data-MT2016`, we will use the iCommands `iget` command to get files from the CyVerse Data Store onto our instance. Since we will be transferring a directory, the `iget ` command requires the option `-r` which is recursive, to allow items within the directory will be transferred. Type:
+```
+$ iget -r microbiome-data-MT2016
+```
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/24-iget-files.png)
+
+4. We can list all contents in on our current instance using the `ls` command. Type:
+```
+ls
+```
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/27-see-directory.png)
+
+5. The available file shown is `microbiome-data-MT2016`. 
+
+
