@@ -19,17 +19,27 @@ Jump to Sections:
 To conserve allocation units (AUs), an instance can be suspended. The instance will need to be `resumed`.
 Resuming a suspended instance
 
-1. Click Projects on the menu bar and then click to open the project with the instance to resume.
+1. Click Projects on the menu bar and then click to open the project, here `qiime`, with the instance to resume.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/60-projects.png)
 
 2. Click the checkbox for the suspended instance to resume.
 
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/61-checkbox-instance.png)
+
 3. Click Resume at the top right.
 
-4. Click yes to the prompt.
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/62-click-resume-instance.png)
 
-5. In the Actions panel on the right, click Resume.
+4. After reading the message, click Yes, resume this instance. 
 
-6. After reading the message, click Yes, resume this instance. The instance status changes to Suspended - resuming and finally to Active.
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/63-click-yes-instance.png)
+
+5. The instance status changes to Suspended - resuming.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/64-instance-resuming.png)
+
+6. The instance status changed to `Active` means it is ready!
 
 More information [on resuming an instance.](https://wiki.cyverse.org/wiki/display/atmman/Suspending%2C+Stopping%2C+Rebooting%2C+Resuming%2C+Starting%2C+Moving%2C+and+Deleting+Instances)
 
