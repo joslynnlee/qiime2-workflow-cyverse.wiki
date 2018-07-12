@@ -26,6 +26,8 @@ In this section, we will learn how to sign up and login into CyVerse accounts. O
 
 _How to sign up for a CyVerse account_
 
+(If you already have an account, scroll to the next section)
+
 1. Go to : https://user.cyverse.org/register. This will pop-up the window below:
  
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-cyverse-signup/cyverse1.png)
