@@ -76,4 +76,48 @@ ls
 
 5. The available file shown is `microbiome-data-MT2016`. 
 
+### Launching a Jupyter Notebook
+
+1. We need to prefix your Docker commands with using `sudo`. Type in the following command after the command prompt `$`:
+
+```
+$ sudo usermod -aG docker $USER
+```
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/28-setting-up-docker.png)
+
+2. You will be prompted to enter your CyVerse password. **THIS WILL NOT SHOW.** Press enter|return.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/29-docker-password.png)
+
+3. We will need to re-login the instance. To first log-out, type:
+```
+exit
+```
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/30-exit.png)
+
+4. After we close the terminal, we can log-in again.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/31-new-screen.png)
+
+5. Type the following command to launch the Jupyter Notebook:
+```
+ezj
+```
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/32-initialize-JN.png)
+
+6. This will launch a series of line and the final one is the web address to connect to the Jupyter Notebook.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/33-JN-start.png)
+
+7. Copy and paste the web link into the web browser address.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/34-JN-http.png)
+
+8. The home screen of the Jupyter Notebook will appear. We should see our directory `microbiome-data-MT2016` because we transferred it from the CyVerse Data Store to the instance using the `iget` command.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/35-JN-home.png)
+
+9. Click on the folder. It will open up for you to see the contents. This interface is useful to navigate within the notebook.
+
+![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/36-JN-data.png)
 
