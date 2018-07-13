@@ -11,7 +11,7 @@ Jump to Sections:
 
 1. [Restarting an Instance](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#restarting-up-instance)
 2. [Transfer files from shared directory](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#transfer-files-from-shared-directory)
-3. [section3](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#transfer-files-from-shared-directory)
+3. [Welcome to the Jupyter Notebook](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#transfer-files-from-shared-directory)
 
 -------
 ### Restarting up Instance
@@ -45,6 +45,8 @@ Resuming a suspended instance
 
 More information [on resuming an instance.](https://wiki.cyverse.org/wiki/display/atmman/Suspending%2C+Stopping%2C+Rebooting%2C+Resuming%2C+Starting%2C+Moving%2C+and+Deleting+Instances)
 
+[Back to top](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Jupyter-Notebook#introduction)
+
 ### Transfer files from shared directory
 
 These `Montana Water Samples` are [shared on the CyVerse Data Store](https://wiki.cyverse.org/wiki/display/DEmanual/Sharing+Data+Files+and+Folders) by your instructor. The instructor should have collected your username prior to starting this module.
@@ -75,6 +77,8 @@ ls
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/27-see-directory.png)
 
 5. The available file shown is `microbiome-data-MT2016`. 
+
+[Back to top](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Jupyter-Notebook#introduction)
 
 ### Launching a Jupyter Notebook
 
@@ -113,7 +117,9 @@ ezj
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/34-JN-http.png)
 
-8. The home screen of the Jupyter Notebook will appear. We should see our directory `microbiome-data-MT2016` because we transferred it from the CyVerse Data Store to the instance using the `iget` command.
+8. The Jupyter Dashboard is the home screen of the Jupyter Notebook that will appear. We should see our directory `microbiome-data-MT2016` because we transferred it from the CyVerse Data Store to the instance using the `iget` command.
+
+[More information about the Dashboard](http://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Notebook%20Basics.html)
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/35-JN-home.png)
 
@@ -121,3 +127,56 @@ ezj
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/36-JN-data.png)
 
+[Back to top](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Jupyter-Notebook#introduction)
+
+### Welcome to the Jupyter Notebook
+
+In this section, you can begin to work within the Jupyter Notebook! This Jupyter Notebook is an interactive environment for writing and running code. The notebook is capable of running code in a wide range of languages. However, each notebook is associated with a single kernel. This notebook is associated with the bash kernel. 
+
+This section will highlight important items but follow the instructions within the notebook to practice and learn.
+
+1. On the home screen, there are four notebook, files ending with `.ipynb`. The goal of these next modules are to work through each of these notebooks! We will be working with the `01-Welcome-to-the-Jupyter-Notebook.ipynb`. Click on the title of the notebook to open it up.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/01-open-notebook.png)
+
+2. You are viewing the top of the notebook. The notebook is an interactive and working document. You can scroll up and down to get an idea the layout of the notebook. 
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/02-viewing-notebook.png)
+
+3. The first thing to do is to make a `copy` of the notebook. This will be the original version and if the other notebook gets messed up, you will at least have the original to work within. You can edit the name if you wish, just know which is the original copy.
+
+Go to `File` --> `Make A Copy`. This will open up a new notebook with `-copy` at the end of the title.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/03-make-a-copy.png)
+
+4. The first block is called a cell. The cell can be two formats for us: `code` and `Markdown`. We are asked to edit the first cell to fill out information. This cell is a `Markdown` cell. Enter edit mode by highlighting the cell and then pressing `ENTER|RETURN` or using the mouse to click on a cell’s editor area. This will change the cell to edit mode. When a cell is in edit mode, is indicated by a green cell border. You can type into the cell, like a normal text editor.
+
+Delete `enter your name(s) here` and add your real name and partner's name (if you have one). To change back, with the cell selected, hold down `SHIFT` and press `ENTER|RETURN`. Update the other sections.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/04-editing-cell.png)
+
+5. Under `What are these cells` we first encounter how to work with a `code` cell. We know it is a code cell because it has a [] 
+
+[More about `code` cells](http://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Running%20Code.html#)
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/07-code-cell.png)
+
+6. The second type of cell is `Markdown`. Markdown is a popular markup language that is a superset of HTML.
+
+[More about `Markdown` cells](http://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html)
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/08-markdown-cell.png)
+
+7. To save a hard copy of the Jupyter Notebook, you can `Download as` a `.ipynb` format. To do this, go to `File` --> `Download as` --> `Notebook (.ipynb)`. This will be a format to only open in a Jupyter Notebook reader. This can be shared with others.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/05-download-as-ipynb.png)
+
+8. The Jupyter Notebook may not always save. It is always essential to `Save and Checkpoint`. To do this, go to `File` --> `Save and Checkpoint`. The notebook can be transfer to the CyVerse Data Store.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/06-save-and-checkpoint.png)
+
+[More information on Jupyter Notebooks](http://nbviewer.jupyter.org/github/ipython/ipython/blob/3.x/examples/Notebook/Index.ipynb)
+
+[More information on Markdown](https://help.github.com/articles/getting-started-with-writing-and-formatting-on-github/)
+
+[Back to top](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Jupyter-Notebook#introduction)
