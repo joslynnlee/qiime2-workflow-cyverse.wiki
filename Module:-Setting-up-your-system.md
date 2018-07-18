@@ -7,16 +7,10 @@ In this lesson, we be setting up files to run in the `scratch` directory of our 
 * navigating filesystems
 
 -------
-Jump to Sections:
+### Understanding CyVerse Instance
 
-1. [section 1](http)
-2. [section 2](https:)
-3. [section 3](https:)
+In the Jupyter Notebook `03-Setting-Up-The-System` we will run in the `/scratch` directory instead of our `home` directory on our instance.
 
--------
-### section 1
+The notebook will run through information about moving files and running in the background verses the Jupyter Notebook on a few steps. 
 
-### section 2
-
-### section 3
-
+We incorporate practice commands in the previous notebooks and build upon those examples.
