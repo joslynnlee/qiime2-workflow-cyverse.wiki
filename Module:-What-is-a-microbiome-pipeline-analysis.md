@@ -12,7 +12,6 @@ Jump to Sections:
 
 1. [Overview on how to conduct a microbiome study](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module%3A-What-is-a-microbiome-pipeline-analysis/_edit#overview-on-how-to-conduct-a-microbiome-study)
 2. [Using QIIME2 to analyze sequences](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module%3A-What-is-a-microbiome-pipeline-analysis/_edit#using-qiime2-to-analyze-sequences)
-3. [section 3](http)
 
 -------
 ### Overview on how to conduct a microbiome study
