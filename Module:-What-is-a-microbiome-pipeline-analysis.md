@@ -26,14 +26,18 @@ This image is from the journal "Conducting a Microbiome Study" by Goodrich JK _e
 
 ### Using QIIME2 to analyze sequences
 
-QIIME2 has a wonderful resource of background information for each of the steps. Here is a schematic that covers the major steps we will run in QIIME2 in the Jupyter Notebook.
+![](https://qiime2.org/assets/img/qiime2.svg)
+
+[QIIME2](https://qiime2.org/)has a wonderful resource of background information for each of the steps. Here is a schematic that covers the major steps we will run in QIIME2 in the Jupyter Notebook.
+
+[Documentation for QIIME2 can be found here.](https://docs.qiime2.org/2018.6/)
 
 ![](https://docs.qiime2.org/2018.6/_images/overview.png)
 
 [Back to top](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module%3A-What-is-a-microbiome-pipeline-analysis/_edit#introduction)
 
 ### Demultiplexing
-All data that is used as input to QIIME 2 is in form of QIIME 2 artifacts, which contain information about the type of data and the source of the data. So, the first thing we need to do is import these sequence data files into a QIIME 2 artifact.
+All data that is used as input in QIIME2 is in form of QIIME 2 artifacts, which contain information about the type of data and the source of the data. So, the first thing we need to do is import these sequence data files into a QIIME 2 artifact.
 
 ### Denoising and Clustering
 Use DADA2 is a pipeline for detecting and correcting (where possible) Illumina amplicon sequence data.
