@@ -142,7 +142,30 @@ _What is an instance?_
 
 An instance, in the Atmosphere world, is a VM image that has been launched. Each instance is a specific VM that exists on a physical compute node, with its own dedicated RAM, CPUs, and disk space.
 
-8. We will need to set up our own virtual machine | instance, here are the basic parameters we need to consider:
+Using the algorithms in QIIME2, we will need the largest virtual machine. The [default allocation](https://pods.iplantcollaborative.org/wiki/display/atmman/Requesting+More+Atmosphere+Resources):
+
+> The default new user resource allocation is 168 AUs (Atmosphere Units), 16 CPUs, 128GB RAM. For more information on allocations for each provider, see Allocation Policies on the CyVerse website.
+
+If we tried to set-up an instance, we couldn't have enough CPU and memory:
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08a-not-enough-resources.png)
+
+8. We will need to request more CPU and Memory. On the Atmosphere home screen, find the 'Need more?' blue button:
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08b-requesting-resource-button.png)
+
+10. Here is the empty form:
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08b-requesting-resource-button.png)
+
+11. Fill out the form with the following details:
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08c-Request-resources-form.png)
+
+12. We will need more than 16 CPUs and 128 GB Memory. We will request 18 CPUs and 130 GB Memory. This request may take a few minutes or hours. Use the Intercom (blue 
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08d-Request-resources-form-filled.png)
+
+13. Next, we will need to set up our own virtual machine | instance, here are the basic parameters we need to consider:
 
 > **Basic Info**
 > 
@@ -162,13 +185,13 @@ An instance, in the Atmosphere world, is a VM image that has been launched. Each
 > 
 > `Allocation Use`: The instance size you select determines how much of your resource allocation you use.
 > 
-> `Resources Instance Will Use`: The instance size you select determines how much of your resource instance allocation you use.
+> `Resources Instance Will Use`: The instance size you select determines how much of your resource instance allocation you use. In this example, we have a 'tiny' instance.
 > 
 > `A total of X of X allocation GBs of Units`: The size you select determines how much of your resource allocation you have available and it will use.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/08-fill-in-instance.png)
 
-9. In order to run the programs algorithms we require the largest instance size - xlarge3 (CPU:16, Mem: 128 GB, Disk:1200 GB). Once everything is filled in like below, click on `LAUNCH INSTANCE`.
+9. In order to run the program's algorithms, we require the largest instance size - xlarge3 (CPU:16, Mem: 128 GB, Disk:1200 GB). Once everything is filled in like below, click on `LAUNCH INSTANCE`.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/09-launch-instance.png)
 
