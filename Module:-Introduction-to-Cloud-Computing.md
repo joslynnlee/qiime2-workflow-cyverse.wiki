@@ -94,29 +94,52 @@ The menu bar at the top of the screen help you navigate the different features o
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/04-atmo-home.png)
 
-Let's start a project! A project is the landing place for the resources – the instances, volumes, images, and links – you use in your work. Each instance must be contained in only one project and a project can have more than one instance or one volume.
+Using the algorithms in QIIME2, we will need the largest virtual machine. The [default allocation](https://pods.iplantcollaborative.org/wiki/display/atmman/Requesting+More+Atmosphere+Resources):
+
+> The default new user resource allocation is 168 AUs (Atmosphere Units), 16 CPUs, 128GB RAM. For more information on allocations for each provider, see Allocation Policies on the CyVerse website.
+
+If we tried to set-up an instance, we couldn't have enough CPU and memory:
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08a-not-enough-resources.png)
+
+4. We will need to request more CPU and Memory. On the Atmosphere home screen, find the 'Need more?' blue button:
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08b-requesting-resource-button.png)
+
+5. Here is the empty form:
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08b-requesting-resource-button.png)
+
+6. Fill out the form with the following details:
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08c-Request-resources-form.png)
+
+9. We will need more than 16 CPUs and 128 GB Memory. We will request 18 CPUs and 130 GB Memory. This request may take a few minutes or hours. An email will be sent once your request is approved.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08d-Request-resources-form-filled.png)
+
+As we wait for approval. let's start a project! A project is the landing place for the resources – the instances, volumes, images, and links – you use in your work. Each instance must be contained in only one project and a project can have more than one instance or one volume.
 
 _[More information on Projects.](https://pods.iplantcollaborative.org/wiki/display/atmman/Using+Projects)_
 
-1. Click on the menu bar `Project` tab. The screen will pop-up. Click on the blue button on the right side is `CREATE NEW PROJECT`.
+10. Click on the menu bar `Project` tab. The screen will pop-up. Click on the blue button on the right side is `CREATE NEW PROJECT`.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/11-create-project.png)
 
-2. A new window will pop up:
+11. A new window will pop up:
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/12-project-info.png)
 
-3. Fill out the boxes with the information below. Once done, click the `CREATE` button.
+12. Fill out the boxes with the information below. Once done, click the `CREATE` button.
 
 > `Project Name:` qiime
 > 
-> `Description:` running a 16S analysis using QIIME2 on Montana water samples; first try!
+> `Description:` running a 16S analysis using QIIME2 on samples; first try!
 _It is strongly encouraged to fill out more details on the description. This will help answer questions later._
 >
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/13-fill-in-project-info.png)
 
-4. Once a project is created, click on the `Image` tab in the top menu bar. Under the search box (filled in with _search across image name, tag or description_), enter `qiime2`:
+13. Once a project is created, click on the `Image` tab in the top menu bar. Under the search box (filled in with _search across image name, tag or description_), enter `qiime2`:
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/05-launch-instance.png)
 
@@ -128,11 +151,11 @@ _What is a virtual machine?_
 
 A virtual machine is a virtualized environment that behaves like a separate computer system. The VM runs on a remote server on CyVerse’s Atmosphere that we set-up as an instance. Communication with the VM is performed on the command line or in Jupyter Notebooks.
 
-6. Under `All Images`, the first hit of `Qiime2 2018.4-Jupyter Notebook` is what we want. Click on the text to select:
+14. Under `All Images`, the first hit of `Qiime2 2018.4-Jupyter Notebook` is what we want. Click on the text to select:
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/06-image-search.png)
 
-7. The new page will give a more detailed description about the `image`. Click on `LAUNCH` to select this image.
+15. The new page will give a more detailed description about the `image`. Click on `LAUNCH` to select this image.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/07-select-image.png)
 
@@ -142,30 +165,7 @@ _What is an instance?_
 
 An instance, in the Atmosphere world, is a VM image that has been launched. Each instance is a specific VM that exists on a physical compute node, with its own dedicated RAM, CPUs, and disk space.
 
-Using the algorithms in QIIME2, we will need the largest virtual machine. The [default allocation](https://pods.iplantcollaborative.org/wiki/display/atmman/Requesting+More+Atmosphere+Resources):
-
-> The default new user resource allocation is 168 AUs (Atmosphere Units), 16 CPUs, 128GB RAM. For more information on allocations for each provider, see Allocation Policies on the CyVerse website.
-
-If we tried to set-up an instance, we couldn't have enough CPU and memory:
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08a-not-enough-resources.png)
-
-8. We will need to request more CPU and Memory. On the Atmosphere home screen, find the 'Need more?' blue button:
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08b-requesting-resource-button.png)
-
-10. Here is the empty form:
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08b-requesting-resource-button.png)
-
-11. Fill out the form with the following details:
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08c-Request-resources-form.png)
-
-12. We will need more than 16 CPUs and 128 GB Memory. We will request 18 CPUs and 130 GB Memory. This request may take a few minutes or hours. Use the Intercom (blue 
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08d-Request-resources-form-filled.png)
-
-13. Next, we will need to set up our own virtual machine | instance, here are the basic parameters we need to consider:
+16. Next, we will need to set up our own virtual machine | instance, here are the basic parameters we need to consider:
 
 > **Basic Info**
 > 
@@ -191,17 +191,17 @@ If we tried to set-up an instance, we couldn't have enough CPU and memory:
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/08-fill-in-instance.png)
 
-9. In order to run the program's algorithms, we require the largest instance size - xlarge3 (CPU:16, Mem: 128 GB, Disk:1200 GB). Once everything is filled in like below, click on `LAUNCH INSTANCE`.
+17. In order to run the program's algorithms, we require the largest instance size - xlarge3 (CPU:16, Mem: 128 GB, Disk:1200 GB). Once everything is filled in like below, click on `LAUNCH INSTANCE`.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/09-launch-instance.png)
 
-10. Once we've got the necessary VM setup, we can watch the status go from `building` to `active`.
+18. Once we've got the necessary VM setup, we can watch the status go from `building` to `active`.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/10-building.png)
 
 > Note: All new and existing users will have a 168 AUs starter allocation, enough time to continuously run a 1 CPU-core instance for 1 week. Users who exceed their allocation will have their instances suspended until their allocation is refreshed. Additional allocation can be obtained using the 'Request more resources' form within Atmosphere, which will be reviewed by an allocation committee. Your resource usage is determined by the cumulative amount of CPUs, RAM, and Atmosphere Units (AUs), or a combination of the three. One AU is roughly equivalent to one CPU-hour, or one CPU-core used per hour. For example, a 16-core instance running for one hour uses 16 AUs. 
 
-11. You've been successful when the `active` status shows:
+19. You've been successful when the `active` status shows:
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/14-status-active.png)
 
@@ -269,7 +269,7 @@ You will see a list of available directories in your CyVerse account. If you wan
 
 ### Suspending an Instance
 
-Our instance is very large and will use up our Allocation Units (AU) very quickly. We can always request more AUs if needed. If you are not moving on to the next module, you should `Suspend` your image.
+Our instance is very large and will use up our Allocation Units (AU) very quickly. We can always request more AUs if needed. (See Request Resources Form as from above) If you are not moving on to the next module, you should `Suspend` your image.
 
 > A suspended instance allows you to save your instance state, without using allocated time, and then restore it to active status later. Although allocation time is not used for the suspended instance, CPU and memory resources remain allocated for the instance and thus cannot be used for other instances.
 
