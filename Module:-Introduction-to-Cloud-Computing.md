@@ -105,15 +105,11 @@ If we tried to set-up an instance, we couldn't have enough CPU and memory:
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08b-requesting-resource-button.png)
 
-5. Here is the empty form:
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08b-requesting-resource-button.png)
-
-6. Fill out the form with the following details:
+5. The form requests what resources we require (top box) and why (bottom box). In the future, requesting Allocation Units (AU) will go through this form. Below is the empty form:
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08c-Request-resources-form.png)
 
-9. We will need more than 16 CPUs and 128 GB Memory. We will request 18 CPUs and 130 GB Memory. This request may take a few minutes or hours. An email will be sent once your request is approved.
+6. We will need more than 16 CPUs and 128 GB Memory. For now, we will fill out the form with the following details in the image below. We will request 18 CPUs and 130 GB Memory. This request may take a few minutes or hours. An email will be sent once your request is approved.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/08d-Request-resources-form-filled.png)
 
