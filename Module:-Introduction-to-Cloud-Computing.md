@@ -303,11 +303,11 @@ Our instance is very large and will use up our Allocation Units (AU) very quickl
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/60-projects.png)
 
-2. Check the box for the active instance to suspend.
+2. Next to the name of the image, check the box for the active instance you wish to suspend.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/61-checkbox-instance.png)
 
-3. Click the Suspend icon (two parallel lines).
+3. Hover of the icon with two parallel lines to see the name 'Suspend'. Click the Suspend icon to suspend.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/53-check-box-suspend.png)
 
@@ -315,12 +315,13 @@ Our instance is very large and will use up our Allocation Units (AU) very quickl
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/54-click-yes-suspend.png)
 
-5. The status changes to Active - suspending.
+5. The status changes to `Active - suspending`.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/55-instance-suspending.png)
 
-6.  The status will change to Suspended, and the IP address changes to 0.0.0.0 or N/A to indicate it is now unassigned. This process may take up to 30 minutes to complete so please be patient.
-You may resume (up to the limit specified in Allocation Policies) or delete the instance at any time.
+6.  The status will change to `Suspended`, and the IP address changes to `0.0.0.0` or `N/A` to indicate it is now unassigned. This process may take up to 30 minutes to complete so please be patient.
+
+You may resume (up to the limit specified in Allocation Policies) or delete the instance at any time. Don't forget to transfer your data before deleting the VM.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/51-suspended.png)
 
