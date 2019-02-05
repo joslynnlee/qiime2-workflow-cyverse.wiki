@@ -27,7 +27,11 @@ Resuming a suspended instance
 
 3. Click Resume at the top right.
 
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/62-click-resume-instance.png)
+
 4. After reading the message, click Yes, resume this instance. 
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/63-click-yes-instance.png)
 
 5. The instance status changes to Suspended - resuming.
 
@@ -108,7 +112,7 @@ exit
 
 5. Going back to Atmosphere home screen, click on Open Web Shell.
 
-![](![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/15-open-old-web-shell.png))
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/44-launchnewwebshell.png)
 
 6. Type the following command to launch the Jupyter Notebook:
 ```
@@ -128,21 +132,23 @@ Press enter|return.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/34-JN-http.png)
 
-7. Copy and paste the web link into the web browser address. To do this highlight the http address.
+7. Let's copy and paste the web link into a new web browser address. First, highlight the http address in the web shell (black screen).
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/35-JN-home.png)
 
-8. Next, hold down CRTL-ALT-SHIFT. This will pop-up the copy-paste screen for the web shell.
+8. Next, hold down the keys CRTL-ALT-SHIFT. This will pop-up the copy-paste screen for the web shell.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/36-JN-data.png)
 
 Learn more about using the Web Shell and Web Desktop [here](https://cyverse.github.io/atmosphere-guides/guacamole_user_guide.html)
 
-9. The text will be placed inside the editor. Copy the link from here.
+9. Any highlighted text within the web shell will be placed inside the editor. In that editor window, copy the test (link).
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/37-webshell-copy.png)
 
-10. In a new browser window, paste the web address. Note: This address will change every time you launch a new VM.
+10. Open a new browser tab and paste the web address. 
+
+> Note: This address will change every time you launch a new VM.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/38-webshell-paste.png)
 
