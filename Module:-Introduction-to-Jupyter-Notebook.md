@@ -47,39 +47,66 @@ More information [on resuming an instance.](https://wiki.cyverse.org/wiki/displa
 
 ### Transfer files from shared directory
 
-These `HHMI Soil Samples` are [shared on the CyVerse Data Store](https://wiki.cyverse.org/wiki/display/DEmanual/Sharing+Data+Files+and+Folders) by your instructor. The instructor should have collected your username prior to starting this module.
+These `HHMI Soil Samples` are [shared on the CyVerse Data Store](https://wiki.cyverse.org/wiki/display/DEmanual/Sharing+Data+Files+and+Folders) by your instructor. The instructor should have collected your username prior to starting this module. 
 
-1. In the previous [Module: Introduction to Cloud Computing](https://github.com/joslynnlee/qiime2/wiki/Module:-Introduction-to-Cloud-Computing), the instance was set-up to run. This assumes you are logged in. In the Atmosphere portal, click on `Open Web Shell`.
+1. To check if files have been shared, you will receive a notification of shared data. To view the files using the Discovery Environment (another platform of CyVerse). The [Discovery Environment](https://www.cyverse.org/discovery-environment) a modern web interface for powerful computing, data, and analysis app resources for your scientific analyses.​ They layout of DE includes a Data, Apps and Analyses icons.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/75-de-layout.png) 
+
+2. In the top right corner is the notification and user profile icons.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/80-shared-notification.png)
+
+3. In the previous [Module: Introduction to Cloud Computing](https://github.com/joslynnlee/qiime2/wiki/Module:-Introduction-to-Cloud-Computing), the instance was set-up to run. This assumes you are logged in. In the Atmosphere portal, click on `Open Web Shell`.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/44-launchnewwebshell.png)
 
-2. A new web shell window will pop up. 
+4. A new web shell window will pop up. 
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/43-new-webshell1.png)
 
-3. To check if you've connected to the CyVerse Data Store, use the iCommands `ils` list command after the command `prompt`. It will show all the available directories found in the CyVerse DataStore.
+5. To check if you've connected to the CyVerse Data Store, use the iCommands `ipwd` command after the `command prompt $`. It will show all your current working directory on the CyVerse DataStore. The output printed is the directory `home/CYVERSEUSERNAME`. This examples shows `joslee`.
 ```
-$ ils
+$ ipwd 
 ``` 
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/69-ipwd-output.png)
 
-4. To transfer the shared directory `microbiome-data`, we will use the iCommands `iget` command to get files from the CyVerse Data Store onto our instance. Since we will be transferring a directory, the `iget ` command requires the option `-r` which is recursive, to allow items within the directory will be transferred. Type:
+6. To transfer files from the user `joslynn`, we can navigate into the directory `home`.
+
 ```
-$ iget -r microbiome-data
+$ icd
+```
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/70-icd-home-iplant.png)
+
+7. Once in `home`, we can will be able to view the shared files from `joslynn`:
+```
+$ ils joslynn
+```
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/26-ls-check%20files.png)
+
+8. The output will show the shared directory of interest:
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/25-type-ils-test.png)
+
+9. To transfer the shared directory `microbiome-data`, we will use the iCommands `iget` command to get files from the CyVerse Data Store onto our instance. The user `joslynn` has shared the directory `microbiome-data`. Since we will be transferring a directory, the `iget ` command requires the option `-r` which is recursive, to allow items within the directory will be transferred. Type:
+```
+$ iget -r joslynn/microbiome-data 
 ```
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/24-iget-files.png)
 
-5. We can list all contents in on our current instance using the `ls` command. Type:
+10. We can list all contents in on our current instance using the `ls` command. Type:
 ```
 ls
 ```
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/26-ls-check%20files.png)
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/72-ls-VM-shared.png)
 
 (We don't use `ils` here because we aren't listing items from the CyVerse Data Store)
 
-6. The available file shown is `microbiome-data`. 
+11. The available file shown is `microbiome-data`. 
 
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/27-see-directory.png)
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/73-ls-VM-shared-output.png)
 
 [Back to top](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Jupyter-Notebook#introduction)
 
@@ -136,29 +163,29 @@ Press enter|return.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/35-JN-home.png)
 
-8. Next, hold down the keys CRTL-ALT-SHIFT. This will pop-up the copy-paste screen for the web shell.
+9. Next, hold down the keys CRTL-ALT-SHIFT. This will pop-up the copy-paste screen for the web shell.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/36-JN-data.png)
 
 Learn more about using the Web Shell and Web Desktop [here](https://cyverse.github.io/atmosphere-guides/guacamole_user_guide.html)
 
-9. Any highlighted text within the web shell will be placed inside the editor. In that editor window, copy the test (link).
+10. Any highlighted text within the web shell will be placed inside the editor. In that editor window, copy the test (link).
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/37-webshell-copy.png)
 
-10. Open a new browser tab and paste the web address. 
+11. Open a new browser tab and paste the web address. 
 
 > Note: This address will change every time you launch a new VM.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/38-webshell-paste.png)
 
-11. The Jupyter Dashboard is the home screen of the Jupyter Notebook that will appear. We should see our directory `microbiome-data` because we transferred it from the CyVerse Data Store to the instance using the `iget` command.
+12. The Jupyter Dashboard is the home screen of the Jupyter Notebook that will appear. We should see our directory `microbiome-data` because we transferred it from the CyVerse Data Store to the instance using the `iget` command.
 
 [More information about the Dashboard](http://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Notebook%20Basics.html)
 
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/35-JN-home.png)
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/39-JN-home.png)
 
-9. Click on the folder. It will open up for you to see the contents. This interface is useful to navigate within the notebook.
+13. Click on the folder. It will open up for you to see the contents. This interface is useful to navigate within the notebook.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/36-JN-data.png)
 
@@ -171,6 +198,8 @@ In this section, you can begin to work within the Jupyter Notebook! This Jupyter
 This section will highlight important items but follow the instructions within the notebook to practice and learn.
 
 1. On the home screen, there are four notebook, files ending with `.ipynb`. The goal of these next modules are to work through each of these notebooks! We will be working with the `01-Welcome-to-the-Jupyter-Notebook.ipynb`. Click on the title of the notebook to open it up.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/40-filesin-JN.png)
 
 2. You are viewing the top of the notebook. The notebook is an interactive and working document. You can scroll up and down to get an idea the layout of the notebook. 
 
