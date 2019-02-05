@@ -19,21 +19,15 @@ Jump to Sections:
 To conserve allocation units (AUs), an instance can be suspended. The instance will need to be `resumed`.
 Resuming a suspended instance
 
-1. Click Projects on the menu bar and then click to open the project, here `qiime`, with the instance to resume.
+1. Click Projects on the menu bar and then click to open the project, here `qiime analysis`, with the instance to resume.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/60-projects.png)
 
 2. Click the checkbox for the suspended instance to resume.
 
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/61-checkbox-instance.png)
-
 3. Click Resume at the top right.
 
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/62-click-resume-instance.png)
-
 4. After reading the message, click Yes, resume this instance. 
-
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/63-click-yes-instance.png)
 
 5. The instance status changes to Suspended - resuming.
 
@@ -49,34 +43,39 @@ More information [on resuming an instance.](https://wiki.cyverse.org/wiki/displa
 
 ### Transfer files from shared directory
 
-These `Montana Water Samples` are [shared on the CyVerse Data Store](https://wiki.cyverse.org/wiki/display/DEmanual/Sharing+Data+Files+and+Folders) by your instructor. The instructor should have collected your username prior to starting this module.
+These `HHMI Soil Samples` are [shared on the CyVerse Data Store](https://wiki.cyverse.org/wiki/display/DEmanual/Sharing+Data+Files+and+Folders) by your instructor. The instructor should have collected your username prior to starting this module.
 
-1. In the previous [Module: Introduction to Cloud Computing](https://github.com/joslynnlee/qiime2/wiki/Module:-Introduction-to-Cloud-Computing), the instance was set-up to run. This assumes you are logged in and have launched your `Open Old Web Shell`.
+1. In the previous [Module: Introduction to Cloud Computing](https://github.com/joslynnlee/qiime2/wiki/Module:-Introduction-to-Cloud-Computing), the instance was set-up to run. This assumes you are logged in. In the Atmosphere portal, click on `Open Web Shell`.
 
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/15-open-old-web-shell.png)
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/44-launchnewwebshell.png)
 
-2. To check if you've connected to the CyVerse Data Store, use the iCommands `ils` list command after the command `prompt`. It will show all the available directories found in the CyVerse DataStore.
+2. A new web shell window will pop up. 
 
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/43-new-webshell1.png)
+
+3. To check if you've connected to the CyVerse Data Store, use the iCommands `ils` list command after the command `prompt`. It will show all the available directories found in the CyVerse DataStore.
 ```
 $ ils
 ``` 
 
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/25-type-ils-test.png)
-
-3. To transfer the shared directory `microbiome-data-MT2016`, we will use the iCommands `iget` command to get files from the CyVerse Data Store onto our instance. Since we will be transferring a directory, the `iget ` command requires the option `-r` which is recursive, to allow items within the directory will be transferred. Type:
+4. To transfer the shared directory `microbiome-data`, we will use the iCommands `iget` command to get files from the CyVerse Data Store onto our instance. Since we will be transferring a directory, the `iget ` command requires the option `-r` which is recursive, to allow items within the directory will be transferred. Type:
 ```
-$ iget -r microbiome-data-MT2016
+$ iget -r microbiome-data
 ```
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/24-iget-files.png)
 
-4. We can list all contents in on our current instance using the `ls` command. Type:
+5. We can list all contents in on our current instance using the `ls` command. Type:
 ```
 ls
 ```
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/27-see-directory.png)
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/26-ls-check%20files.png)
 
-5. The available file shown is `microbiome-data-MT2016`. 
+(We don't use `ils` here because we aren't listing items from the CyVerse Data Store)
+
+6. The available file shown is `microbiome-data`. 
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/27-see-directory.png)
 
 [Back to top](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Jupyter-Notebook#introduction)
 
@@ -89,7 +88,11 @@ $ sudo usermod -aG docker $USER
 ```
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/28-setting-up-docker.png)
 
-2. You will be prompted to enter your CyVerse password. **THIS WILL NOT SHOW.** Press enter|return.
+2. You will be prompted to enter your CyVerse password. 
+
+**THIS WILL NOT SHOW.** 
+
+Press enter|return.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/29-docker-password.png)
 
@@ -99,25 +102,51 @@ exit
 ```
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/30-exit.png)
 
-4. After we close the terminal, we can log-in again.
+4. Click on 'Logout'.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/31-new-screen.png)
 
-5. Type the following command to launch the Jupyter Notebook:
+5. Going back to Atmosphere home screen, click on Open Web Shell.
+
+![](![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/15-open-old-web-shell.png))
+
+6. Type the following command to launch the Jupyter Notebook:
 ```
 ezj
 ```
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/32-initialize-JN.png)
 
-6. This will launch a series of line and the final one is the web address to connect to the Jupyter Notebook.
+7. You will be prompted to enter your CyVerse password. 
 
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/33-JN-start.png)
+**THIS WILL NOT SHOW.** 
 
-7. Copy and paste the web link into the web browser address.
+Press enter|return.
 
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/34-JN-http.png)
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/33-JN-start.png)
 
-8. The Jupyter Dashboard is the home screen of the Jupyter Notebook that will appear. We should see our directory `microbiome-data-MT2016` because we transferred it from the CyVerse Data Store to the instance using the `iget` command.
+8. This will launch a series of line and the final one is the web address to connect to the Jupyter Notebook.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/34-JN-http.png)
+
+7. Copy and paste the web link into the web browser address. To do this highlight the http address.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/35-JN-home.png)
+
+8. Next, hold down CRTL-ALT-SHIFT. This will pop-up the copy-paste screen for the web shell.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/36-JN-data.png)
+
+Learn more about using the Web Shell and Web Desktop [here](https://cyverse.github.io/atmosphere-guides/guacamole_user_guide.html)
+
+9. The text will be placed inside the editor. Copy the link from here.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/37-webshell-copy.png)
+
+10. In a new browser window, paste the web address. Note: This address will change every time you launch a new VM.
+
+![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/38-webshell-paste.png)
+
+11. The Jupyter Dashboard is the home screen of the Jupyter Notebook that will appear. We should see our directory `microbiome-data` because we transferred it from the CyVerse Data Store to the instance using the `iget` command.
 
 [More information about the Dashboard](http://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Notebook%20Basics.html)
 
@@ -137,11 +166,7 @@ This section will highlight important items but follow the instructions within t
 
 1. On the home screen, there are four notebook, files ending with `.ipynb`. The goal of these next modules are to work through each of these notebooks! We will be working with the `01-Welcome-to-the-Jupyter-Notebook.ipynb`. Click on the title of the notebook to open it up.
 
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/01-open-notebook.png)
-
 2. You are viewing the top of the notebook. The notebook is an interactive and working document. You can scroll up and down to get an idea the layout of the notebook. 
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/Welcome-to-the-Jupyter-Notebook/02-viewing-notebook.png)
 
 3. The first thing to do is to make a `copy` of the notebook. This will be the original version and if the other notebook gets messed up, you will at least have the original to work within. You can edit the name if you wish, just know which is the original copy.
 
