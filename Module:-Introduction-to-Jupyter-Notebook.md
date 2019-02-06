@@ -121,7 +121,7 @@ ls
 
 (We don't use `ils` here because we aren't listing items from the CyVerse Data Store)
 
-11. The available file shown is `microbiome-data`. 
+11. The available directory shown is `microbiome-data`. 
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/73-ls-VM-shared-output.png)
 
