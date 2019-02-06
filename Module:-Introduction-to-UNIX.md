@@ -5,7 +5,7 @@ In this lesson, we will learn how to run useful code in Jupyter Notebooks and le
 * What is a command shell and why should we use one?
 * Learn how to explain how the shell relates to the keyboard, screen, the operative system and programs
 * Become comfortable in navigating filesystems
-* learn new UNIX commands to use in data tranfers, viewing files and running QIIME2
+* learn new UNIX commands to use in data transfers, viewing files and running QIIME2
 
 -------
 Jump to Sections:
