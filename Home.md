@@ -22,16 +22,17 @@ This module runs UNIX exercises in a Jupyter Notebook on CyVerse's Atmosphere Cl
 
 This module covers moves the user into the `scratch` directory for memory intensive computing processes.
 
+### Running a microbiome analysis with the QIIME2 pipeline
+
 [Module: What is a microbiome analysis?](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-What-is-a-microbiome-pipeline-analysis)
 
 This modules introduces a big picture view of the microbiome analysis.
 
-### Working with QIIME2 pipeline
+[Module: QIIME2 Workflow](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-QIIME2-Workflow)
 
-Module: Quality Control - Are my sequences of good quality?
+This module contain four inside but works out in one Jupyter Notebook with the following lessons.
 
-Module: Clustering Sequences - How do I deal with all these sequences?
-
-Module: Phylogeny and Taxonomic analysis - Who do these sequences belong to?
-
-Module: Diversity analysis - How do my samples compare to one another?
+* Module: Quality Control - Are my sequences of good quality?
+* Module: Clustering Sequences - How do I deal with all these sequences?
+* Module: Phylogeny and Taxonomic analysis - Who do these sequences belong to?
+* Module: Diversity analysis - How do my samples compare to one another?
