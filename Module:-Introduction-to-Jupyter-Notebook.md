@@ -1,6 +1,6 @@
 # Introduction
 
-In this lesson, we will learn how to use Jupyter Notebooks on our CyVerse Atmosphere Instance.
+In this lesson, we will learn how to use Jupyter Notebooks on our launched CyVerse Atmosphere Instance.
 
 * reconnect to an suspended instance
 * learn transfer data from CyVerse Data Store to the instance
@@ -9,22 +9,22 @@ In this lesson, we will learn how to use Jupyter Notebooks on our CyVerse Atmosp
 -------
 Jump to Sections:
 
-1. [Restarting an Instance](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#restarting-up-instance)
+1. [Resuming an Instance](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#restarting-up-instance)
 2. [Transfer files from shared directory](https://github.com/joslynnlee/qiime2/wiki/Module%3A-Introduction-to-Jupyter-Notebook/_edit#transfer-files-from-shared-directory)
 3. [Welcome to the Jupyter Notebook](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Jupyter-Notebook#welcome-to-the-jupyter-notebook)
 
 -------
 _It is recommended to follow the instructions below directly._
 
-### Restarting up Instance
+### Resuming up Instance
 
-To conserve allocation units (AUs), an instance can be suspended. A suspended instance allows you to save your instance state, without using allocated time, and then restore it to active status later. Although allocation time is not used for the suspended instance, CPU and memory resources remain allocated for the instance and thus cannot be used for other instances. To get the instance out of the `suspended` state, it will need to be `resumed`.
+To conserve allocation units (AUs), an instance can be suspended. A suspended instance allows you to save your instance state, without using allocated time, and then restore it to active status later. Although allocation time is not used for the suspended instance, CPU and memory resources remain allocated for the instance and thus cannot be used for other instances. To get the instance out of the `suspended` state, it will need to be `active`.
 
 1. Click `Projects` on the menu bar to view available Projects. Open the necessary project, here `qiime analysis`, with the xlarge3 instance to `resume`.
 
 ![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/60-projects.png)
 
-2. Find the checkbox next to the instance named ``Qiime2 2018.11-JupyteLab` to resume. Check the box.
+2. Find the checkbox next to the instance named ``Qiime2 2018.11-JupyterLab` to resume. Check the box.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/61-checkbox-instance.png)
 
