@@ -13,9 +13,35 @@ Jump to Sections:
 -------
 ### Welcome to the Jupyter Notebook
 
-In this section, you can begin to work within the Jupyter Notebook! This Jupyter Notebook is an interactive environment for writing and running code. Code can be UNIX or python depending on which kernel is running. This can be identified in the top right corner. Bash or python is the language accessible for the notebook running. These notebooks are very different than using the web shell/console. Below assumes you have the Jupyter Notebook running from the web address. The section highlights the important items within the notebook to practice and learn.
+### Introduction
 
-1. On the home screen, there is a listing of notebooks (files ending with `.ipynb`). The goal of these next modules are to work through each of these notebooks! We will start with the `01-Welcome-to-the-Jupyter-Notebook.ipynb`. Click on the title of the notebook to open it up.
+The Jupyter Notebook is an **interactive** computing environment that enables users to author notebook documents that include: 
+- code  
+- plots *(results)* 
+- narrative text *(like above)*
+- images *(example diagrams)*
+- video
+
+The notebook moves from the terminal (console-base) to providing a web-based interface to capture the computational process of:
+- documenting
+- executing code 
+- communicating the results
+
+Learn more at [Project Jupyter](http://jupyter.org/).
+
+### Why use a notebook like this?
+
+These Jupyter Notebooks provide a complete and self-contained **record of a computation** *(just like a wet-lab notebook)*. These notebooks support reproducible research by organizing and documenting the steps of a bioinformatics workflow. The notebooks let you work with code and see results. The notebooks can also be a teaching guide for running through an analysis.
+
+When you're first learning to run an analysis, you may forget why you chose a particular parameter or where a piece of code came from. These explanatory texts are helpful to one's future self when returning back to the analysis a few months downstream.
+
+Learn more about [reproducibility in Jupyter Notebooks](https://arxiv.org/abs/1810.08055).
+
+The Jupyter Notebook is an interactive environment for writing and running code. Code can be UNIX or python depending on which kernel is running. This can be identified in the top right corner. Bash or python is the language accessible for the notebook running. These notebooks are very different than using the web shell/console. Below assumes you have the Jupyter Notebook running from the web address. The section highlights the important items within the notebook to practice and learn.
+
+Download a copy here:
+
+1. Notebooks are files ending with `.ipynb` and can be opened in CyVerse VICE. The goal of these next modules are to work through each of these notebooks! We will start with the `01-Welcome-to-the-Jupyter-Notebook.ipynb`. Click on the title of the notebook to open it up.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/40-filesin-JN.png)
 
