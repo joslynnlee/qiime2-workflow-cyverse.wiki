@@ -1,5 +1,7 @@
 # Introduction
 
+UPDATE: Atmosphere is no longer available for general use and access requests will be automatically denied. Users may request DE-VICE to launch interactive apps, notebooks, and containers.
+
 In this lesson, we will be connecting to the cloud computing resource Atmosphere on CyVerse!
 
 * learn basic concepts of about cloud computing to understand a remote and local server
