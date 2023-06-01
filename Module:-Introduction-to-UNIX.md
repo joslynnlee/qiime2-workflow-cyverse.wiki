@@ -28,6 +28,12 @@ Jump to Sections:
 
 ### Working through the `02-UNIX-Basics-Learning` Jupyter Notebook
 
+Download the notebook with empty cells:
+https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/jupyter-notebooks/UNIX-Basics-Learning.ipynb
+
+Download the notebook with pre-filled in cells:
+https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/jupyter-notebooks/UNIX-Basics-Learning-filled-in.ipynb
+
 Note: This notebook can be done in class or individually at your own pace.
 
 _TIPS:_ 
@@ -42,50 +48,4 @@ Learn about more [UNIX lessons](http://swcarpentry.github.io/shell-novice/)
 
 [Back to top](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module%3A-Introduction-to-UNIX/_edit#introduction)
 
-1. We will follow steps from [Launching a Jupyter Notebook](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Jupyter-Notebook#welcome-to-the-jupyter-notebook)
-
-These are direct instructions to follow to set-up the Jupyter environment on our virtual machines. This continues from the previous instructions of being logged into the virtual machine through the Web Shell.
-
-2. Starting in the Atmosphere portal, click on Open Web Shell.
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/44-launchnewwebshell.png)
-
-3. When the prompt is ready, type the following command `ezj`:
-```
-$ ezj
-```
-![](https://github.com/joslynnlee/qiime2/blob/master/images-setting-up/32-initialize-JN.png)
-
-4. You will be prompted to enter your CyVerse password. **THIS WILL NOT SHOW AS YOU TYPE.** Press enter|return.
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/33-JN-start.png)
-
-5. This will launch a series of lines and the final one is the http web address to connect to the Jupyter Notebook.
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/34-JN-http.png)
-
-6. Let's copy and paste the web address into a new web browser address. First, highlight/select the http address in the web shell.
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/35-JN-home.png)
-
-7. Next, hold down the keys CRTL-ALT-SHIFT. This will pop-up the copy-paste screen for the web shell.
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/36-JN-data.png)
-
-Learn more about using the Web Shell and Web Desktop [here](https://cyverse.github.io/atmosphere-guides/guacamole_user_guide.html)
-
-8. Any highlighted text within the web shell will be placed inside the editor panel. In that editor panel, copy the http address.
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/37-webshell-copy.png)
-
-9. Open a new browser tab and paste the web address. 
-
-> Note: This address will change every time you launch a new VM.
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/38-webshell-paste.png)
-
-10. On the home screen, there is a listing of notebooks (files ending with `.ipynb`). For this modules we will start with the `02-UNIX-basics-learning.ipynb`. Click on the title of the notebook to open it up.
-
-![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/40-filesin-JN.png)
-
-11. Begin working the the lesson in the Jupyter Notebook!
+Begin working the the lesson in the Jupyter Notebook using CyVerse's VICE: https://cyverse.org/visual-interactive-computing-environment-vice
