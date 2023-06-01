@@ -41,6 +41,8 @@ The Jupyter Notebook is an interactive environment for writing and running code.
 
 Download a copy here:
 
+https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/jupyter-notebooks/Welcome-to-the-Jupyter-Notebook.ipynb
+
 1. Notebooks are files ending with `.ipynb` and can be opened in CyVerse VICE. The goal of these next modules are to work through each of these notebooks! We will start with the `01-Welcome-to-the-Jupyter-Notebook.ipynb`. Click on the title of the notebook to open it up.
 
 ![](https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/images-setting-up/40-filesin-JN.png)
