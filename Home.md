@@ -1,6 +1,6 @@
 ## Welcome to the Microbiome CRE wiki!
 
-This is the home page for setting up compute resources on [CyVerse's Atmosphere](http://www.cyverse.org/atmosphere) and running through a [QIIME2](https://qiime2.org/) workflow on a 16S amplicon dataset.
+This is the home page for setting up compute resources on CyVerse VICE to run through a [QIIME2](https://qiime2.org/) workflow on a 16S rRNA amplicon dataset.
 
 The modules can be accessed below or on the side panel. Below describes the lessons:
 
@@ -8,25 +8,25 @@ The modules can be accessed below or on the side panel. Below describes the less
 
 [Module: Introduction to Cloud Computing](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Cloud-Computing)
 
-This module introduces the set-up for CyVerse's Atmosphere Cloud Computing.
+This module introduces the set-up for [CyVerse's Atmosphere](http://www.cyverse.org/atmosphere) Cloud Computing. This has been discontinued to the general CyVerse public as of 2022. This is still available as a reference for cloud computing.
 
 [Module: Introduction to Jupyter Notebook](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-Jupyter-Notebook)
 
-This module introduces the set-up of running Jupyter Notebooks on CyVerse's Atmosphere Cloud Computing and how the Jupyter Notebook works for an interactive computing environment.
+This module introduces the background reproducibility and running Jupyter Notebooks. This has been adapted for running on CyVerse's VICE.
 
 [Module: Introduction to UNIX](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Introduction-to-UNIX)
 
-This module runs UNIX exercises in a Jupyter Notebook on CyVerse's Atmosphere Cloud Computing.
+This module runs UNIX exercises in a Jupyter Notebook and common UNIX commands that are useful in general computing but also for integrating in CyVerse.
 
 [Module: Setting up the System](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-Setting-up-your-system)
 
-This module covers moves the user into the `scratch` directory for memory intensive computing processes.
+This module covers moves the user into the `scratch` directory for memory intensive computing processes in Atmosphere. Atmosphere has been discontinued to the general CyVerse public as of 2022. This is still available as a reference for the scratch directories in CyVerse.
 
 ### Running a microbiome analysis with the QIIME2 pipeline
 
 [Module: What is a microbiome analysis?](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-What-is-a-microbiome-pipeline-analysis)
 
-This modules introduces a big picture view of the microbiome analysis.
+This modules introduces a big picture view of the microbiome analysis in QIIME 2.
 
 [Module: QIIME2 Workflow](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module:-QIIME2-Workflow)
 
