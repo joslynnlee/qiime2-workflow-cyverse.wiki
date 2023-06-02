@@ -8,7 +8,7 @@ In this lesson, we will run the Jupyter Notebook `04-QIIME2-workflow`. This less
 -------
 1. [Getting Started on QIIME2](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module%3A-QIIME2-Workflow/_edit#getting-started-on-qiime2)
 2. [Working through the modules](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module%3A-QIIME2-Workflow/_edit#continue-in-the-04-qiime2-workflowipynb-jupyter-notebook-that-contains-the-following-four-modules)
-3. [Checking on submitted job progress](https://github.com/joslynnlee/qiime2-workflow-cyverse/wiki/Module%3A-QIIME2-Workflow/_edit#checking-on-submitted-job-progress)
+
 -------
 ### Getting Started on QIIME2
 
@@ -24,4 +24,6 @@ Module: Phylogeny and Taxonomic analysis - Who do these sequences belong to?
 
 Module: Diversity analysis - How do my samples compare to one another?
 
-Download notebook: 
+Download example notebook: https://github.com/joslynnlee/qiime2-workflow-cyverse/blob/master/jupyter-notebooks/QIIME2-workflow-MEM.ipynb
+
+This notebook was adapted from various QIIME 2 tutorials (v2021.2) to combine into one: https://docs.qiime2.org/
